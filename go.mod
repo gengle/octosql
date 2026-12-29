@@ -1,6 +1,6 @@
 module github.com/cube2222/octosql
 
-go 1.18
+go 1.22
 
 require (
 	github.com/Masterminds/semver v1.5.0
@@ -36,7 +36,7 @@ require (
 )
 
 require (
-	github.com/andybalholm/brotli v1.0.3 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/cespare/xxhash v1.1.0 // indirect
 	github.com/cockroachdb/apd v1.1.0 // indirect
 	github.com/davecgh/go-spew v1.1.1 // indirect
